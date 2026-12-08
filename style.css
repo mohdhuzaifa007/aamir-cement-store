@@ -1,0 +1,450 @@
+/* Aamir Cement Store: base styles, sections and responsive layouts. */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+    background: #f1efe8;
+    color: #191b1d;
+    font: 16px/1.6 system-ui,sans-serif;
+}
+
+a {
+    color: inherit;
+}
+
+button,input,select {
+    font: inherit;
+}
+
+button,.btn {
+    cursor: pointer;
+    border: 0;
+    background: #f4cb32;
+    color: #17191b;
+    padding: 14px 20px;
+    font-weight: 800;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
+    outline: 3px solid #1978c0;
+    outline-offset: 4px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #17191b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 5vw;
+    flex-wrap: wrap;
+}
+
+header strong {
+    font-size: 19px;
+    letter-spacing: -.6px;
+    text-transform: uppercase;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#lang {
+    padding: 8px 14px;
+}
+
+#progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: #f4cb32;
+    z-index: 20;
+    width: 0;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    background: #f4cb32;
+    min-height: 560px;
+    align-items: stretch;
+}
+
+.hero>div {
+    padding: 65px 5vw;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    max-height: 650px;
+    object-fit: cover;
+    filter: contrast(1.05);
+}
+
+.eyebrow,.kicker {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+h1,h2,h3 {
+    line-height: 1.05;
+    letter-spacing: -.045em;
+}
+
+h1 {
+    font-size: clamp(44px,6.5vw,105px);
+    text-transform: uppercase;
+    margin: 24px 0;
+}
+
+h2 {
+    font-size: clamp(34px,4.5vw,64px);
+    margin: 12px 0 22px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+.hero p {
+    max-width: 540px;
+}
+
+.hero .btn {
+    background: #17191b;
+    color: white;
+    margin: 8px 8px 0 0;
+}
+
+.hero .secondary {
+    background: transparent;
+    color: #17191b;
+    border: 1px solid;
+}
+
+.strip {
+    background: #17191b;
+    color: #f4cb32;
+    padding: 18px 5vw;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+section {
+    padding: 70px 5vw;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 14px;
+}
+
+.product {
+    border: 1px solid #b8b6af;
+    background: #faf9f5;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product h3 {
+    margin: 18px 0 0;
+}
+
+.product p {
+    flex: 1;
+}
+
+.product a {
+    font-weight: 800;
+    text-decoration: none;
+    border-top: 1px solid #ccc;
+    padding-top: 12px;
+}
+
+.product img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5vw;
+    align-items: center;
+}
+
+.split>img {
+    width: 100%;
+    max-height: 440px;
+    object-fit: cover;
+}
+
+#about {
+    background: #17191b;
+    color: #fff;
+}
+
+#about .kicker {
+    color: #f4cb32;
+}
+
+.stats {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    border-top: 1px solid #555;
+    padding-top: 20px;
+}
+
+.stats b {
+    display: block;
+    font-size: 36px;
+    color: #f4cb32;
+}
+
+.panel {
+    background: white;
+    padding: 24px;
+    border: 1px solid #c5c2b9;
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    margin: 12px 0 5px;
+}
+
+input,select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #777;
+    background: white;
+    min-width: 0;
+}
+
+.material-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+.material-row label {
+    margin: 0;
+}
+
+.material-row input {
+    width: 100%;
+}
+
+#summary {
+    background: #f1efe8;
+    padding: 12px;
+    white-space: pre-line;
+    margin: 15px 0;
+}
+
+#gallery {
+    background: #e4e1d8;
+}
+
+.photos {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 12px;
+}
+
+.photos button {
+    padding: 0;
+    background: none;
+}
+
+.photos img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+dialog {
+    max-width: 90vw;
+    border: 0;
+    padding: 12px;
+    background: #17191b;
+    color: white;
+}
+
+dialog img {
+    display: block;
+    max-width: 80vw;
+    max-height: 75vh;
+}
+
+dialog::backdrop {
+    background: #000b;
+}
+
+#contact {
+    background: #f4cb32;
+}
+
+#contact .btn {
+    background: #17191b;
+    color: white;
+    margin: 4px;
+}
+
+footer {
+    background: #17191b;
+    color: white;
+    padding: 30px 5vw;
+}
+
+footer a {
+    margin-right: 15px;
+}
+
+#status {
+    font-size: 13px;
+    color: #f4cb32;
+}
+
+html[lang=hi] h1 {
+    font-size: clamp(40px,5vw,80px);
+    line-height: 1.25;
+    letter-spacing: 0;
+}
+
+html[lang=hi] h2 {
+    line-height: 1.25;
+    letter-spacing: 0;
+}
+
+@media (max-width:850px) {
+    .hero,.split {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 0;
+    }
+
+    .hero>div {
+        padding: 40px 5vw;
+    }
+
+    .hero img {
+        height: 300px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .photos {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .photos button:first-child {
+        grid-column: 1/-1;
+    }
+
+    section {
+        padding: 45px 5vw;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    header {
+        gap: 8px;
+    }
+
+}
+
+@media (max-width:450px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .photos img {
+        height: 150px;
+    }
+
+    header strong {
+        font-size: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .panel {
+        padding: 15px;
+    }
+
+    .hero img {
+        height: 230px;
+    }
+
+}
+
+@media (prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+/* Responsive map in the contact section */
+.store-map {
+    display: block;
+    width: 100%;
+    height: 320px;
+    border: 1px solid #17191b;
+    margin-top: 24px;
+}
